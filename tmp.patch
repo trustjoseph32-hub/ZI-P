@@ -1,0 +1,46 @@
+--- src/data/mock/seedData.ts
++++ src/data/mock/seedData.ts
+@@ -194,6 +194,42 @@
+     variants: [
+       { id: 'v-4', productId: 'prod-4', name: '60 капсул', sku: 'STR-60', price: 2800, stock: 80 }
+     ],
+     imageUrl: 'antistress'
++  },
++  {
++    id: 'prod-eco-1',
++    name: 'Мёд с Алтая',
++    slug: 'altay-honey',
++    type: 'eco',
++    status: 'active',
++    categoryId: 'honey',
++    
++    description: 'Натуральный мёд с горных пасек Алтая.',
++    shortDescription: 'Горный мёд',
++    fullDescription: 'Натуральный мёд, собранный в экологически чистых районах Горного Алтая. Богатый вкус и множество полезных свойств.',
++    
++    taskIds: [],
++    stateIds: [],
++    audienceIds: [],
++    
++    composition: [
++      { name: 'Мёд натуральный цветочный', amount: '100', unit: '%', isDemoData: true }
++    ],
++    ingredientIds: [],
++    
++    usageText: 'Рекомендуется добавлять в чай или употреблять в чистом виде.',
++    courseText: 'Не имеет ограничений',
++    
++    price: 950,
++    currency: 'RUB',
++    
++    imageAssetKey: 'products.immunity', // fallback
++    galleryAssetKeys: [],
++    
++    badges: [{ id: 'b-eco-1', text: 'Эко', type: 'highlight' }],
++    
++    reviews: [],
++    comparison: { benefits: [], features: [], isDemoData: true },
++    seo: { title: 'Мёд с Алтая - Экопродукты Золото Императора', description: 'Экологически чистый мёд' },
++    isDemoData: true
+   }
+ ];
